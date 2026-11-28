@@ -1,0 +1,18 @@
+{
+  "commit": "opt1",
+  "tag": "after",
+  "case": "P0-08",
+  "tier": "headless-soft",
+  "browser": "chromium/swiftshader",
+  "viewport": "1440x820@1",
+  "pageErrors": [],
+  "transferBytes": 1686673,
+  "result": {
+    "heapAfterEach": [
+      7.6,
+      8.2,
+      8.4
+    ]
+  },
+  "recordedAt": "2026-11-28 08:08:33"
+}

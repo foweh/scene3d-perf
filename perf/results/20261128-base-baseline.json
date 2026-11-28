@@ -1,0 +1,407 @@
+{
+  "P0-01": {
+    "commit": "base",
+    "tag": "baseline",
+    "case": "P0-01",
+    "tier": "headless-soft",
+    "browser": "chromium/swiftshader",
+    "viewport": "1440x820@1",
+    "pageErrors": [],
+    "transferBytes": 1683697,
+    "result": {
+      "enabled": true,
+      "frames": 18,
+      "fps": {
+        "p50": 2.2930520201887665,
+        "p1": 2.4630541871921183,
+        "avg": 2.229295422168247
+      },
+      "frameMs": {
+        "p50": 436.1000061035156,
+        "p1": 406,
+        "avg": 448.57222154405383
+      },
+      "jankRate": 1,
+      "longTask": {
+        "max": 761,
+        "avg": 444.8421052631579,
+        "count": 19
+      },
+      "draw": {
+        "calls": 11,
+        "triangles": 2668,
+        "textures": 8,
+        "geometries": 24
+      },
+      "heapMB": 8.370817184448242,
+      "firstFrame": 498,
+      "modelDecodeMs": 0,
+      "feedReadbackMs": 82.6,
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+      "dpr": 1,
+      "viewport": "1440x820"
+    },
+    "recordedAt": "2026-11-28 07:55:45"
+  },
+  "P0-02": {
+    "commit": "base",
+    "tag": "baseline",
+    "case": "P0-02",
+    "tier": "headless-soft",
+    "browser": "chromium/swiftshader",
+    "viewport": "1440x820@1",
+    "pageErrors": [],
+    "transferBytes": 3060316,
+    "result": {
+      "enabled": true,
+      "frames": 12,
+      "fps": {
+        "p50": 2.2522522522522523,
+        "p1": 2.4563988823565,
+        "avg": 2.245340920160256
+      },
+      "frameMs": {
+        "p50": 444,
+        "p1": 407.1000061035156,
+        "avg": 445.36666615804035
+      },
+      "jankRate": 1,
+      "longTask": {
+        "max": 471,
+        "avg": 444.5833333333333,
+        "count": 12
+      },
+      "draw": {
+        "calls": 11,
+        "triangles": 2668,
+        "textures": 21,
+        "geometries": 47
+      },
+      "heapMB": 12.540939331054688,
+      "firstFrame": 408,
+      "modelDecodeMs": 1,
+      "feedReadbackMs": 89.4,
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+      "dpr": 1,
+      "viewport": "1440x820"
+    },
+    "recordedAt": "2026-11-28 07:56:11"
+  },
+  "P0-03": {
+    "commit": "base",
+    "tag": "baseline",
+    "case": "P0-03",
+    "tier": "headless-soft",
+    "browser": "chromium/swiftshader",
+    "viewport": "1440x820@1",
+    "pageErrors": [],
+    "transferBytes": 1683688,
+    "result": {
+      "enabled": true,
+      "frames": 12,
+      "fps": {
+        "p50": 2.244668911335578,
+        "p1": 2.2930520201887665,
+        "avg": 2.2273781902552203
+      },
+      "frameMs": {
+        "p50": 445.5,
+        "p1": 436.1000061035156,
+        "avg": 448.9583333333333
+      },
+      "jankRate": 1,
+      "longTask": {
+        "max": 476,
+        "avg": 445.25,
+        "count": 12
+      },
+      "draw": {
+        "calls": 11,
+        "triangles": 2668,
+        "textures": 8,
+        "geometries": 83
+      },
+      "heapMB": 8.532831192016602,
+      "firstFrame": 439,
+      "modelDecodeMs": 0,
+      "feedReadbackMs": 87.4,
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+      "dpr": 1,
+      "viewport": "1440x820"
+    },
+    "recordedAt": "2026-11-28 07:56:30"
+  },
+  "P0-04": {
+    "commit": "base",
+    "tag": "baseline",
+    "case": "P0-04",
+    "tier": "headless-soft",
+    "browser": "chromium/swiftshader",
+    "viewport": "1440x820@1",
+    "pageErrors": [],
+    "transferBytes": 1683388,
+    "result": {
+      "f14": {
+        "enabled": true,
+        "frames": 12,
+        "fps": {
+          "p50": 2.276348799880403,
+          "p1": 2.295157153965905,
+          "avg": 2.2064096149937096
+        },
+        "frameMs": {
+          "p50": 439.29998779296875,
+          "p1": 435.70001220703125,
+          "avg": 453.2250010172526
+        },
+        "jankRate": 1,
+        "longTask": {
+          "max": 478,
+          "avg": 441.6363636363636,
+          "count": 11
+        },
+        "draw": {
+          "calls": 11,
+          "triangles": 2668,
+          "textures": 8,
+          "geometries": 24
+        },
+        "heapMB": 8.32071304321289,
+        "firstFrame": 441,
+        "modelDecodeMs": 0,
+        "feedReadbackMs": 86.7,
+        "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+        "dpr": 1,
+        "viewport": "1440x820"
+      },
+      "f16": {
+        "enabled": true,
+        "frames": 12,
+        "fps": {
+          "p50": 2.3843586422340732,
+          "p1": 2.5068939967432105,
+          "avg": 2.3961661341853038
+        },
+        "frameMs": {
+          "p50": 419.3999938964844,
+          "p1": 398.8999938964844,
+          "avg": 417.3333333333333
+        },
+        "jankRate": 1,
+        "longTask": {
+          "max": 449,
+          "avg": 417,
+          "count": 12
+        },
+        "draw": {
+          "calls": 11,
+          "triangles": 2668,
+          "textures": 8,
+          "geometries": 24
+        },
+        "heapMB": 7.669153213500977,
+        "firstFrame": 441,
+        "modelDecodeMs": 0,
+        "feedReadbackMs": 67,
+        "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+        "dpr": 1,
+        "viewport": "1440x820"
+      }
+    },
+    "recordedAt": "2026-11-28 07:56:50"
+  },
+  "P0-05": {
+    "commit": "base",
+    "tag": "baseline",
+    "case": "P0-05",
+    "tier": "headless-soft",
+    "browser": "chromium/swiftshader",
+    "viewport": "1440x820@1",
+    "pageErrors": [],
+    "transferBytes": 1683388,
+    "result": {
+      "enabled": true,
+      "frames": 11,
+      "fps": {
+        "p50": 2.0538098429563783,
+        "p1": 2.295684081699395,
+        "avg": 2.0577671332386234
+      },
+      "frameMs": {
+        "p50": 486.8999938964844,
+        "p1": 435.6000061035156,
+        "avg": 485.96363691850144
+      },
+      "jankRate": 1,
+      "longTask": {
+        "max": 525,
+        "avg": 482.8,
+        "count": 10
+      },
+      "draw": {
+        "calls": 11,
+        "triangles": 2668,
+        "textures": 8,
+        "geometries": 24
+      },
+      "heapMB": 7.559814453125,
+      "firstFrame": 422,
+      "modelDecodeMs": 0,
+      "feedReadbackMs": 163.5,
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+      "dpr": 1,
+      "viewport": "1440x820"
+    },
+    "recordedAt": "2026-11-28 07:57:10"
+  },
+  "P0-06": {
+    "commit": "base",
+    "tag": "baseline",
+    "case": "P0-06",
+    "tier": "headless-soft",
+    "browser": "chromium/swiftshader",
+    "viewport": "1440x820@1",
+    "pageErrors": [],
+    "transferBytes": 1683688,
+    "result": {
+      "enabled": true,
+      "frames": 12,
+      "fps": {
+        "p50": 2.34192037470726,
+        "p1": 2.48632513587606,
+        "avg": 2.34237748526891
+      },
+      "frameMs": {
+        "p50": 427,
+        "p1": 402.20001220703125,
+        "avg": 426.9166717529297
+      },
+      "jankRate": 1,
+      "longTask": {
+        "max": 463,
+        "avg": 423.3333333333333,
+        "count": 12
+      },
+      "draw": {
+        "calls": 11,
+        "triangles": 2668,
+        "textures": 8,
+        "geometries": 24
+      },
+      "heapMB": 8.073118209838867,
+      "firstFrame": 410,
+      "modelDecodeMs": 0,
+      "feedReadbackMs": 81.1,
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+      "dpr": 1,
+      "viewport": "1440x820"
+    },
+    "recordedAt": "2026-11-28 07:58:06"
+  },
+  "P0-07": {
+    "commit": "base",
+    "tag": "baseline",
+    "case": "P0-07",
+    "tier": "headless-soft",
+    "browser": "chromium/swiftshader",
+    "viewport": "1440x820@1",
+    "pageErrors": [],
+    "transferBytes": 1683688,
+    "result": {
+      "enabled": true,
+      "frames": 11,
+      "fps": {
+        "p50": 2.1039344112829648,
+        "p1": 2.3446658851113718,
+        "avg": 2.124495427326075
+      },
+      "frameMs": {
+        "p50": 475.29998779296875,
+        "p1": 426.5,
+        "avg": 470.7000011097301
+      },
+      "jankRate": 1,
+      "longTask": {
+        "max": 492,
+        "avg": 469.9166666666667,
+        "count": 12
+      },
+      "draw": {
+        "calls": 18,
+        "triangles": 3752,
+        "textures": 8,
+        "geometries": 45
+      },
+      "heapMB": 7.833356857299805,
+      "firstFrame": 452,
+      "modelDecodeMs": 0,
+      "feedReadbackMs": 140.6,
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+      "dpr": 1,
+      "viewport": "1440x820"
+    },
+    "recordedAt": "2026-11-28 07:58:26"
+  },
+  "P0-08": {
+    "commit": "base",
+    "tag": "baseline",
+    "case": "P0-08",
+    "tier": "headless-soft",
+    "browser": "chromium/swiftshader",
+    "viewport": "1440x820@1",
+    "pageErrors": [],
+    "transferBytes": 1683988,
+    "result": {
+      "heapAfterEach": [
+        8.3,
+        8.1,
+        7.8
+      ]
+    },
+    "recordedAt": "2026-11-28 07:58:48"
+  },
+  "P0-09": {
+    "commit": "base",
+    "tag": "baseline",
+    "case": "P0-09",
+    "tier": "headless-soft",
+    "browser": "chromium/swiftshader",
+    "viewport": "1440x820@1",
+    "pageErrors": [],
+    "transferBytes": 1683988,
+    "result": {
+      "enabled": true,
+      "frames": 14,
+      "fps": {
+        "p50": 2.2711788047339327,
+        "p1": 2.477700656286708,
+        "avg": 2.277793148366512
+      },
+      "frameMs": {
+        "p50": 440.29998779296875,
+        "p1": 403.6000061035156,
+        "avg": 439.0214276994978
+      },
+      "jankRate": 1,
+      "longTask": {
+        "max": 471,
+        "avg": 438,
+        "count": 14
+      },
+      "draw": {
+        "calls": 11,
+        "triangles": 2668,
+        "textures": 9,
+        "geometries": 25
+      },
+      "heapMB": 9.86520004272461,
+      "firstFrame": 418,
+      "modelDecodeMs": 0,
+      "feedReadbackMs": 50.9,
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+      "dpr": 1,
+      "viewport": "1440x820"
+    },
+    "recordedAt": "2026-11-28 07:59:12"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "commit": "base",
+  "tag": "baseline",
+  "case": "P0-05",
+  "tier": "headless-soft",
+  "browser": "chromium/swiftshader",
+  "viewport": "1440x820@1",
+  "pageErrors": [],
+  "transferBytes": 1683388,
+  "result": {
+    "enabled": true,
+    "frames": 11,
+    "fps": {
+      "p50": 2.0538098429563783,
+      "p1": 2.295684081699395,
+      "avg": 2.0577671332386234
+    },
+    "frameMs": {
+      "p50": 486.8999938964844,
+      "p1": 435.6000061035156,
+      "avg": 485.96363691850144
+    },
+    "jankRate": 1,
+    "longTask": {
+      "max": 525,
+      "avg": 482.8,
+      "count": 10
+    },
+    "draw": {
+      "calls": 11,
+      "triangles": 2668,
+      "textures": 8,
+      "geometries": 24
+    },
+    "heapMB": 7.559814453125,
+    "firstFrame": 422,
+    "modelDecodeMs": 0,
+    "feedReadbackMs": 163.5,
+    "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+    "dpr": 1,
+    "viewport": "1440x820"
+  },
+  "recordedAt": "2026-11-28 07:57:10"
+}
